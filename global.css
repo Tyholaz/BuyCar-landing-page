@@ -1,0 +1,111 @@
+@import "tailwindcss";
+
+@layer utilities {
+    .no-scrollbar::-webkit-scrollbar {
+        display: none;
+    }
+    .no-scrollbar {
+        -ms-overflow-style: none;
+        scrollbar-width: none;
+  }
+}
+
+@font-face{
+    font-family: 'PlusJakarta';
+    src: url('../fonts/PlusJakartaSans-VariableFont_wght.ttf');
+    font-weight: 400;
+    font-style: normal;
+}
+
+@theme {
+    --color-maimBack: #191919;
+    --color-maimText: #ffffff;
+    --color-grayAcent: #667085;
+    --color-grayAcent2: #9FA1A3;
+    --color-grayOpasity: #D0D5DD;
+    --color-graybackOpasity: #43454E66;
+    --color-graybackOpasity2: #43454E99;
+    --color-grayFooter: #2A2B2E;
+    --color-mainRed: #DF2935;
+
+
+}
+
+body{
+    font-family: 'PlusJakarta';
+}
+
+.wrapper{
+    @apply bg-maimBack flex flex-col items-center min-h-[100vh] overflow-hidden;
+}
+
+.section{
+    @apply w-[100%] flex flex-col items-center p-[20px];
+}
+
+.container{
+    @apply max-w-[1240px] w-[100%];
+}
+
+.linksContainer a{
+    @apply text-maimText;
+    font-weight: 500;
+}
+
+.languageSwitcher{
+    @apply text-maimText;
+    font-weight: 500;
+}
+.absoluteBackgroudHeader{
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    z-index: 1;
+
+    background: 
+        linear-gradient(98.24deg, rgba(0, 0, 0, 0.7) -4.71%, rgba(0, 0, 0, 0.05) 49.17%, rgba(0, 0, 0, 0.5) 112.55%),
+        linear-gradient(190.56deg, #000000 -11.17%, rgba(0, 0, 0, 0) 44.23%, rgba(0, 0, 0, 0.52) 60.17%, rgba(0, 0, 0, 0.2) 98.99%),
+        url('../img/backgroundBaner.jpeg');
+
+    background-size: cover;
+    background-position: center;
+}
+.absoluteBackgroundCarByers{
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+
+    background: 
+        linear-gradient(177.66deg, #191919 7.25%, rgba(12, 12, 12, 0) 54.11%, #191919 95.46%),
+        linear-gradient(96.96deg, #000000 7.57%, rgba(0, 0, 0, 0.37) 67.3%, rgba(0, 0, 0, 0) 97.31%),
+        
+
+        url('../img/porsheBack.jpeg') no-repeat center 59%;
+}
+.absoluteBackgroundExperience {
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    right: 0;
+    left: 0;
+
+    background: url('../img/icon/lineGroup.svg') no-repeat center bottom;
+    background-size: 100% auto;
+
+    z-index: 1;
+}
+.footHeades{
+    @apply text-white text-[20px] leading-[25px] font-[600];
+}
+
+.footLinks{
+    @apply text-[16px] leading-[20px] font-[500] text-grayAcent2;
+}
+
+.footLinksSmall{
+    @apply text-[12px] leading-[15px] font-[500] text-grayAcent2;
+}
